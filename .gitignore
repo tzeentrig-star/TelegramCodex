@@ -1,0 +1,11 @@
+node_modules/
+models/
+.env*
+*.log
+*.pid
+*.xml
+owner.txt
+dialogs-*.json
+Tasks/
+local-api.enabled
+*.zip

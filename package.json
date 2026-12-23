@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@huggingface/transformers": "3.8.1",
+    "ogg-opus-decoder": "1.7.3"
+  }
+}
